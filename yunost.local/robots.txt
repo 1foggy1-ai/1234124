@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /index.php
+Allow: /login.php
+Disallow: /admin.php
+Disallow: /cabinet.php
+Disallow: /config/
+Disallow: /modules/
+Disallow: /uploads/
+
+Sitemap: http://yunost.local/sitemap.xml
